@@ -4,17 +4,13 @@
 
 class Solver
 {
-    public:
-
+public:
     long long calls = 0;
+    bool solve(Cube& cube);
 
-    bool solve(Cube&);
-
-    private:
-
-    bool findEmpty(Cube&, int&, int&, int&);
-
-    bool isValid(Cube&, int, int, int, int);
+private:
+    bool isValid(const Cube& cube, int layer, int row, int col, int value) const;
+    bool search(Cube& cube);
 };
 
 #endif
