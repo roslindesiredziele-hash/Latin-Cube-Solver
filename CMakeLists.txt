@@ -12,4 +12,4 @@ if(BUILD_TESTING)
   add_executable(latin_cube_tests tests/latin_cube_tests.cpp)
   target_link_libraries(latin_cube_tests PRIVATE latin_cube)
   add_test(NAME latin_cube_tests COMMAND latin_cube_tests)
-endif
+endif()
