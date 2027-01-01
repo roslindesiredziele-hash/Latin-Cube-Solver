@@ -2,6 +2,7 @@
 
 #include <limits>
 #include <vector>
+#include <utility>
 
 bool Solver::isValid(const Cube& cube, int layer, int row, int col, int value) const
 {
